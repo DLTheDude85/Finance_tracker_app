@@ -1,0 +1,4 @@
+pattern,category,is_transfer,other_side,amount
+# Copy this file to my_rules.csv and add your own rules. my_rules.csv is checked before rules.csv and is never uploaded to GitHub.,,,,
+# Example: STARBUCKS always counts as Dining,,,,
+STARBUCKS,Dining,no,,

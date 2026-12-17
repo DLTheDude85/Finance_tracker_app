@@ -1,0 +1,86 @@
+[server]
+headless = true
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# The dark "Money green" look. The light version and the switch between them
+# are in dashboard/theme.py.
+[theme]
+base = "dark"
+primaryColor = "#22c55e"
+backgroundColor = "#0e1311"
+secondaryBackgroundColor = "#18201b"
+textColor = "#e6ede8"
+borderColor = "#26312a"
+linkColor = "#4ade80"
+greenColor = "#22c55e"
+orangeColor = "#f5b942"
+yellowColor = "#f5b942"
+redColor = "#f87171"
+blueColor = "#2dd4bf"
+dataframeHeaderBackgroundColor = "#151c18"
+dataframeBorderColor = "#232d27"
+chartCategoricalColors = ["#16a34a", "#8b8cf6"]
+font = "Inter, sans-serif"
+headingFont = "Space Grotesk, Inter, sans-serif"
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+showSidebarBorder = false
+metricValueFontWeight = 600
+metricValueFontSize = "1.75rem"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-400-normal.woff2"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-500-normal.woff2"
+weight = "500"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-600-normal.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-700-normal.woff2"
+weight = "700"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/space-grotesk-latin-500-normal.woff2"
+weight = "500"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/space-grotesk-latin-600-normal.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/space-grotesk-latin-700-normal.woff2"
+weight = "700"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#0a0e0c"
+secondaryBackgroundColor = "#141b17"
+textColor = "#cfdad3"
+primaryColor = "#22c55e"
+borderColor = "#1d2621"

@@ -1,0 +1,13 @@
+# Your private data - never uploaded
+data/
+statements/*.pdf
+*.pdf
+my_rules.csv
+.streamlit/secrets.toml
+output/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
